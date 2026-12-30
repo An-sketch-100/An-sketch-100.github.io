@@ -11,3 +11,4 @@ Static site for GitHub Pages (no build step).
 
 ## Update
 Replace `assets/Anjana_Panda_Resume.pdf` with a newer resume of the same name; edit `index.html` to add projects.
+
